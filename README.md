@@ -1,6 +1,3 @@
 # CLI_CLASS
-
-## irtiza
-## usman rizwan
 ## Ahmed 
-
+Ahad Mehdi 
